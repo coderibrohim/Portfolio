@@ -1,0 +1,66 @@
+import {
+  ChefHat,
+  Clapperboard,
+  CloudSun,
+  ShoppingBag,
+  Trophy,
+  UserRound,
+} from "lucide-react";
+
+// Raqam — loyiha yaratilgan tartib. Ro'yxat eng yangisidan boshlanadi.
+export const projects = [
+  {
+    number: "06",
+    name: "MovieZone",
+    category: "Movie Discovery",
+    desc: "Filmlarni kashf qilish uchun yaratilgan web ilova. Trending va mashhur filmlarni ko'rish, filmlarni qidirish, sahifalash orqali ko'rib chiqish hamda har bir film haqida batafsil ma'lumot olish imkoniyatlarini taqdim etadi.",
+    tech: ["React", "JavaScript", "Tailwind CSS", "React Router", "API"],
+    link: "https://movies-app-neon-seven.vercel.app",
+    icon: Clapperboard,
+  },
+  {
+    number: "05",
+    name: "Nova Shop",
+    category: "E-Commerce",
+    desc: "Online do'kon bo'lib, mahsulotlarni ko'rish, qidirish, kategoriyalar bo'yicha filterlash, batafsil ma'lumotlarni ko'rish va savatchaga mahsulot qo'shish imkoniyatlarini taqdim etadi.",
+    tech: ["React", "JavaScript", "Tailwind CSS", "Shadcn UI", "React Router", "Context"],
+    link: "https://nova-shop-cyan.vercel.app",
+    icon: ShoppingBag,
+  },
+  {
+    number: "04",
+    name: "Weather App",
+    category: "Weather Application",
+    desc: "Dunyoning istalgan joyidagi ob-havoni aniqlash va ko'rish uchun yaratilgan loyiha.",
+    tech: ["JavaScript", "HTML", "CSS"],
+    link: "https://weatherapps-omega.vercel.app",
+    icon: CloudSun,
+  },
+  {
+    number: "03",
+    name: "Tennis Shot Counter",
+    category: "Interactive App",
+    desc: "Tennis o‘yinidagi zarbalarni hisoblash uchun yaratilgan interaktiv counter ilovasi.",
+    tech: ["React", "JavaScript"],
+    link: "https://tennis-shot-counter.vercel.app/",
+    icon: Trophy,
+  },
+  {
+    number: "02",
+    name: "Random User",
+    category: "API Integration",
+    desc: "Tasodifiy foydalanuvchilar ma’lumotlarini ko‘rsatadigan interaktiv loyiha.",
+    tech: ["React", "API"],
+    link: "https://random-user-six-delta.vercel.app/",
+    icon: UserRound,
+  },
+  {
+    number: "01",
+    name: "Kitchen App",
+    category: "Web Application",
+    desc: "Foydalanuvchilarni ro‘yxatdan o‘tkazish va tizimga kirish imkoniyatlariga ega hamda taomlar retseplarini qo'shish, tayyor retseptlarni olish.",
+    tech: ["React", "Authentication"],
+    link: "https://authentication-one-pied.vercel.app/",
+    icon: ChefHat,
+  },
+];
