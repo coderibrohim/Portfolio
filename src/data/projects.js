@@ -57,7 +57,7 @@ export const projects = [
     category: "Management System",
     desc: "ERP faoliyatini boshqarish uchun yaratilgan web tizim. Rezidentlar, xodimlar va loyihalarni nazorat qilish, ma'lumotlarni qo'shish, tahrirlash va qidirish hamda umumiy statistikani qulay dashboard orqali kuzatish imkoniyatlarini taqdim etadi.",
     tech: ["React", "JavaScript", "Tailwind CSS", "React Router", "API"],
-    link: "https://",
+    link: "https://itpark-management.vercel.app",
     icon: Building2, // lucide-react'dan: import { Building2 } from "lucide-react"
   },
   {
