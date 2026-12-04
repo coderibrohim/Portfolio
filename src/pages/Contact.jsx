@@ -35,7 +35,7 @@ const Contact = () => {
             <Send size={28} className="clink__icon" />
             <span className="clink__body">
               <small>Tez va qulay muloqot uchun</small>
-              <strong>Telegram — @mahbubiy571i</strong>
+              <strong>Telegram — Ibrohimjon</strong>
             </span>
             <ArrowUpRight size={30} className="clink__arrow" />
           </a>

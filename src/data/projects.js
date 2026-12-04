@@ -1,4 +1,6 @@
 import {
+  BookOpen,
+  Building2,
   ChefHat,
   Clapperboard,
   CloudSun,
@@ -10,7 +12,22 @@ import {
 // Raqam — loyiha yaratilgan tartib. Ro'yxat eng yangisidan boshlanadi.
 export const projects = [
   {
-    number: "06",
+    number: "08",
+    name: "Book Library",
+    category: "Book Discovery",
+    desc: "Kitoblarni kashf qilish va izlash uchun yaratilgan web ilova. Kitoblarni qidirish, mashhur asarlarni ko'rish, sahifalash orqali kitoblar ro'yxatini ko'rib chiqish hamda har bir kitob haqida batafsil ma'lumot olish imkoniyatlarini taqdim etadi.",
+    tech: [
+      "React",
+      "JavaScript",
+      "Tailwind CSS",
+      "React Router",
+      "Open Library API",
+    ],
+    link: "https://online-library-rust.vercel.app",
+    icon: BookOpen,
+  },
+  {
+    number: "07",
     name: "MovieZone",
     category: "Movie Discovery",
     desc: "Filmlarni kashf qilish uchun yaratilgan web ilova. Trending va mashhur filmlarni ko'rish, filmlarni qidirish, sahifalash orqali ko'rib chiqish hamda har bir film haqida batafsil ma'lumot olish imkoniyatlarini taqdim etadi.",
@@ -19,13 +36,29 @@ export const projects = [
     icon: Clapperboard,
   },
   {
-    number: "05",
+    number: "06",
     name: "Nova Shop",
     category: "E-Commerce",
     desc: "Online do'kon bo'lib, mahsulotlarni ko'rish, qidirish, kategoriyalar bo'yicha filterlash, batafsil ma'lumotlarni ko'rish va savatchaga mahsulot qo'shish imkoniyatlarini taqdim etadi.",
-    tech: ["React", "JavaScript", "Tailwind CSS", "Shadcn UI", "React Router", "Context"],
+    tech: [
+      "React",
+      "JavaScript",
+      "Tailwind CSS",
+      "Shadcn UI",
+      "React Router",
+      "Context",
+    ],
     link: "https://nova-shop-cyan.vercel.app",
     icon: ShoppingBag,
+  },
+  {
+    number: "05",
+    name: "ERP Management",
+    category: "Management System",
+    desc: "ERP faoliyatini boshqarish uchun yaratilgan web tizim. Rezidentlar, xodimlar va loyihalarni nazorat qilish, ma'lumotlarni qo'shish, tahrirlash va qidirish hamda umumiy statistikani qulay dashboard orqali kuzatish imkoniyatlarini taqdim etadi.",
+    tech: ["React", "JavaScript", "Tailwind CSS", "React Router", "API"],
+    link: "https://",
+    icon: Building2, // lucide-react'dan: import { Building2 } from "lucide-react"
   },
   {
     number: "04",
