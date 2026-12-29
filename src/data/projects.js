@@ -12,6 +12,9 @@ import {
 // Raqam — loyiha yaratilgan tartib. Ro'yxat eng yangisidan boshlanadi.
 export const projects = [
   {
+    number:"09"
+  },
+  {
     number: "08",
     name: "Book Library",
     category: "Book Discovery",
